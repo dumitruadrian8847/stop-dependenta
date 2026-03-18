@@ -1,0 +1,390 @@
+/* PDF Guide Styles - Optimizat pentru Print & Digital */
+
+/* === GLOBAL SETTINGS === */
+.pdf-container {
+  width: 100%;
+  background: #000000;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #ffffff;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* === PAGE STRUCTURE === */
+.pdf-page {
+  width: 100%;
+  min-height: 100vh;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  page-break-after: always;
+  background: #000000;
+  position: relative;
+}
+
+.page-content {
+  width: 100%;
+  max-width: 600px;
+}
+
+/* === COPERTĂ === */
+.cover-page {
+  background: radial-gradient(ellipse at center, rgba(220, 38, 38, 0.15) 0%, #000000 70%);
+}
+
+.cover-content {
+  text-align: center;
+  width: 100%;
+}
+
+.cover-title {
+  font-size: clamp(3.5rem, 10vw, 6rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 4rem;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.cover-subtitle {
+  margin-bottom: 4rem;
+}
+
+.cover-subtitle p {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-weight: 600;
+  color: #ef4444;
+  line-height: 1.8;
+  margin: 0.5rem 0;
+}
+
+.cover-description {
+  margin-bottom: 5rem;
+}
+
+.guide-label {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  color: #fb923c;
+  font-weight: 600;
+  line-height: 1.8;
+  margin: 0.5rem 0;
+}
+
+.cover-author {
+  margin-top: 6rem;
+}
+
+.cover-author p {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.1em;
+}
+
+/* === INTRO PAGE === */
+.intro-page {
+  text-align: left;
+}
+
+.intro-text {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  line-height: 1.8;
+  color: #d1d5db;
+  margin-bottom: 2rem;
+}
+
+.intro-text.emphasis {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: clamp(1.4rem, 3.5vw, 2rem);
+  margin-bottom: 3rem;
+}
+
+.intro-text.highlight {
+  color: #ef4444;
+  font-weight: 700;
+}
+
+.intro-text.spacing-top {
+  margin-top: 3rem;
+}
+
+.intro-list {
+  margin: 3rem 0;
+  padding-left: 2rem;
+}
+
+.intro-item {
+  font-size: clamp(1.4rem, 3.5vw, 2rem);
+  color: #fb923c;
+  font-weight: 700;
+  margin: 1rem 0;
+}
+
+.intro-final {
+  margin-top: 4rem;
+}
+
+/* === CHAPTER PAGES === */
+.chapter-page {
+  text-align: left;
+}
+
+.chapter-number {
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  color: #ef4444;
+  margin-bottom: 2rem;
+  letter-spacing: 0.2em;
+}
+
+.chapter-title {
+  font-size: clamp(3rem, 7vw, 5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 3rem;
+  color: #ffffff;
+}
+
+.chapter-intro {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  line-height: 1.6;
+  color: #d1d5db;
+  margin-bottom: 3rem;
+}
+
+.chapter-list {
+  margin-top: 3rem;
+}
+
+.chapter-list.centered {
+  text-align: center;
+}
+
+.list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.chapter-list.centered .list-item {
+  justify-content: center;
+  gap: 0;
+}
+
+.bullet {
+  width: 12px;
+  height: 12px;
+  background: linear-gradient(135deg, #ef4444 0%, #fb923c 100%);
+  border-radius: 50%;
+  margin-top: 0.8rem;
+  flex-shrink: 0;
+}
+
+.chapter-list.centered .bullet {
+  display: none;
+}
+
+.list-item p {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  line-height: 1.6;
+  color: #d1d5db;
+  font-weight: 500;
+}
+
+/* === TRUTH PAGE (Capitol 5) === */
+.truth-content {
+  margin-top: 4rem;
+  text-align: left;
+}
+
+.truth-text {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  line-height: 1.6;
+  color: #d1d5db;
+  margin-bottom: 2rem;
+}
+
+.truth-text.emphasis {
+  color: #ef4444;
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-top: 3rem;
+}
+
+/* === FIRST STEP (Capitol 6) === */
+.first-step {
+  margin-top: 4rem;
+  text-align: left;
+}
+
+.step-intro {
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  color: #d1d5db;
+  margin-bottom: 2rem;
+}
+
+.step-quote {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  color: #ef4444;
+  line-height: 1.3;
+  margin-top: 2rem;
+  font-style: italic;
+}
+
+/* === SIMPLE MESSAGE (Capitol 8) === */
+.simple-message {
+  margin-top: 4rem;
+  text-align: left;
+}
+
+.message-text {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: #fb923c;
+  line-height: 1.4;
+}
+
+/* === FINAL PAGE === */
+.final-page {
+  text-align: center;
+}
+
+.final-content {
+  width: 100%;
+}
+
+.final-text {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  line-height: 1.6;
+  color: #d1d5db;
+  margin-bottom: 2rem;
+}
+
+.final-text.emphasis {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 4rem;
+}
+
+.final-cta {
+  margin-top: 5rem;
+}
+
+.final-text.spacing {
+  margin-top: 3rem;
+}
+
+.final-text.highlight {
+  color: #ef4444;
+  font-weight: 800;
+}
+
+.final-text.large {
+  font-size: clamp(3rem, 7vw, 5rem);
+  margin-top: 2rem;
+}
+
+/* === BACK COVER === */
+.back-cover {
+  background: radial-gradient(ellipse at center, rgba(251, 146, 60, 0.12) 0%, #000000 70%);
+  text-align: center;
+}
+
+.back-content {
+  width: 100%;
+}
+
+.back-text {
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  color: #d1d5db;
+  margin-bottom: 3rem;
+}
+
+.back-contact {
+  font-size: clamp(3rem, 7vw, 5rem);
+  font-weight: 800;
+  color: #fb923c;
+  margin-bottom: 3rem;
+  letter-spacing: 0.05em;
+}
+
+.back-subtitle {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  color: #9ca3af;
+  margin-bottom: 4rem;
+}
+
+.back-note {
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  color: #ef4444;
+  font-weight: 700;
+  margin-top: 4rem;
+}
+
+/* === PRINT STYLES === */
+@media print {
+  .pdf-page {
+    page-break-after: always;
+    page-break-inside: avoid;
+  }
+  
+  .pdf-container {
+    background: #000000 !important;
+  }
+  
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .pdf-page {
+    padding: 3rem 1.5rem;
+    min-height: 100vh;
+  }
+  
+  .page-content {
+    max-width: 100%;
+  }
+  
+  .list-item {
+    gap: 1rem;
+  }
+  
+  .bullet {
+    margin-top: 0.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .pdf-page {
+    padding: 2rem 1rem;
+  }
+  
+  .cover-title {
+    margin-bottom: 3rem;
+  }
+  
+  .cover-subtitle {
+    margin-bottom: 3rem;
+  }
+  
+  .cover-description {
+    margin-bottom: 4rem;
+  }
+}
+
+/* === PAGE BREAK CONTROL === */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
